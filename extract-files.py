@@ -62,8 +62,6 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('sensors.qsh.so', 'sensors.ayn.so'),
     'vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini': blob_fixup()
         .regex_replace('g_sta_sap_scc_on_dfs_chan=0', 'g_sta_sap_scc_on_dfs_chan=2'),
-    'vendor/lib64/soundfx/libbundleaidl.so': blob_fixup()
-        .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk_prebuilt.so'),
     'vendor/lib64/android.hardware.bluetooth.audio-impl_prebuilt.so': blob_fixup()
         .replace_needed('libbluetooth_audio_session_aidl.so', 'libbluetooth_audio_session_aidl_prebuilt.so'),
     (
