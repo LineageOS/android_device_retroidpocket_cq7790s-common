@@ -5,6 +5,7 @@ mhi_dev_uci.ko
 mhi_dev_satellite.ko
 pinctrl-spmi-gpio.ko
 pinctrl-spmi-mpp.ko
+pwm-clk.ko
 pci-msm-drv.ko
 clk-scmi.ko
 debugcc-sun.ko
@@ -268,6 +269,7 @@ spss_utils.ko
 synx-driver.ko
 ipclite_test.ko
 focaltech_fts.ko
+hxchipset_ts.ko
 qts.ko
 haptic.ko
 msm_video.ko
