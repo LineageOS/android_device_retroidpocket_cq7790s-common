@@ -226,6 +226,7 @@ qcom-cpufreq-hw-debug.ko
 qcom_lpm.ko
 leds-qcom-flash.ko
 leds-qcom-lpg.ko
+pwm-clk.ko
 leds-qti-flash.ko
 leds-qpnp-vibrator-ldo.ko
 si_core_module.ko
@@ -293,6 +294,7 @@ synx-driver.ko
 ipclite.ko
 moorechip-joystick.ko
 focaltech_fts.ko
+hxchipset_ts.ko
 spf_core_dlkm.ko
 gpr_dlkm.ko
 snd_event_dlkm.ko
