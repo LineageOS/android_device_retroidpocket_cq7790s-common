@@ -110,6 +110,7 @@ mhi_dev_uci.ko
 mhi_dev_satellite.ko
 pinctrl-spmi-gpio.ko
 pinctrl-spmi-mpp.ko
+pwm-clk.ko
 pci-msm-drv.ko
 clk-scmi.ko
 debugcc-sun.ko
@@ -293,6 +294,7 @@ synx-driver.ko
 ipclite.ko
 moorechip-joystick.ko
 focaltech_fts.ko
+hxchipset_ts.ko
 spf_core_dlkm.ko
 gpr_dlkm.ko
 snd_event_dlkm.ko
