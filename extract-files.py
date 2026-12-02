@@ -53,6 +53,11 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('.*media_codecs_(google_audio|google_c2|google_telephony|google_video|vendor_audio).*\n', ''),
     'vendor/etc/perf/perfconfigstore.xml': blob_fixup()
         .regex_replace(r'(Name="vendor\.debug\.enable\.memperfd"\s+Value=")true"', r'\1false"'),
+    'vendor/etc/sensors/config/json.lst': blob_fixup()
+        .add_line_if_missing('nicobar_icm4x6xa_0.json'),
+    'vendor/etc/sensors/config/nicobar_icm4x6xa_0.json': blob_fixup()
+        .regex_replace('"data": "-x"', '"data": "+x"')
+        .regex_replace('"data": "-y"', '"data": "+y"'),
     'vendor/etc/sensors/hals.conf': blob_fixup()
         .regex_replace('sensors.qsh.so', 'sensors.ayn.so'),
     'vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini': blob_fixup()
