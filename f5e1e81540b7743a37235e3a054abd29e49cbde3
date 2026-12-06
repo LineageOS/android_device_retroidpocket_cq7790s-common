@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfe7ce5c_66e78d93",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-06T16:28:53Z",
+      "side": 1,
+      "message": "`/apex/com.android.virt/bin/vm run-microdroid --protected` works now.",
+      "revId": "f5e1e81540b7743a37235e3a054abd29e49cbde3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
