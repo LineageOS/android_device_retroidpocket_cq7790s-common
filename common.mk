@@ -42,6 +42,9 @@ PRODUCT_PACKAGES += \
     libagmipcservice \
     libaudio_aidl_conversion_common_ndk \
     libaudiochargerlistener \
+    libaudiocorehal.default \
+    libaudiocorehal.qti \
+    libaudioeffecthal.qti \
     libbatterylistener \
     libcustomva_intf \
     libfmpal \
@@ -364,7 +367,6 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix_aidl.xml
 DEVICE_MANIFEST_FILE := \
-    $(AUDIO_HAL_DIR)/configs/sun/manifest_audio_qti_services.xml \
     $(LOCAL_PATH)/vintf/manifest_kera.xml
 
 # Virtualization service
