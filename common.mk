@@ -258,7 +258,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.memtrack-service
 
 # Overlays
-$(call inherit-product, hardware/ayn/overlay/dualscreen/dualscreen.mk)
 $(call inherit-product, hardware/ayn/overlay/lineage/lineage.mk)
 $(call inherit-product, hardware/ayn/overlay/qssi/qssi.mk)
 
@@ -284,7 +283,7 @@ PRODUCT_COPY_FILES += \
     vendor/qcom/opensource/power/config/sun/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml
 
 # Product characteristics
-PRODUCT_CHARACTERISTICS := device
+PRODUCT_CHARACTERISTICS := device,dualscreen
 
 # Recovery
 $(call soong_config_set_bool,recovery,target_recovery_uses_qti_drm,true)
