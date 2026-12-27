@@ -59,7 +59,7 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('"data": "-x"', '"data": "+x"')
         .regex_replace('"data": "-y"', '"data": "+y"'),
     'vendor/etc/sensors/hals.conf': blob_fixup()
-        .regex_replace('sensors.qsh.so', 'sensors.ayn.so'),
+        .regex_replace('sensors.qsh.so', 'sensors.handheld.so'),
     'vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini': blob_fixup()
         .regex_replace('g_sta_sap_scc_on_dfs_chan=0', 'g_sta_sap_scc_on_dfs_chan=2'),
     (
