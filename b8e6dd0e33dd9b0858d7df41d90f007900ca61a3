@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1d4dd3c_f1db4b4a",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 470,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-30T16:07:51Z",
+      "side": 0,
+      "message": "Remove",
+      "range": {
+        "startLine": 469,
+        "startChar": 0,
+        "endLine": 470,
+        "endChar": 36
+      },
+      "revId": "b8e6dd0e33dd9b0858d7df41d90f007900ca61a3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e269bddd_60b4fc41",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-30T16:07:51Z",
+      "side": 0,
+      "message": "Remove",
+      "range": {
+        "startLine": 492,
+        "startChar": 0,
+        "endLine": 492,
+        "endChar": 32
+      },
+      "revId": "b8e6dd0e33dd9b0858d7df41d90f007900ca61a3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
